@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "52d211ae-8ea6-76bd-4245-487d125c08c5",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "4",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\HP\\Downloads\\4.jpeg",
+    "references": []
+  }
+]

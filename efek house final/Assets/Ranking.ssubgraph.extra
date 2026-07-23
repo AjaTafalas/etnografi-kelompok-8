@@ -1,0 +1,27 @@
+[
+  {
+    "guid": {
+      "a": "7e0dc090-69bb-48d1-003f-c4be26c9e493",
+      "b": ""
+    },
+    "extraType": "ResItemVSSubgraph",
+    "name": "Ranking",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "D:\\Semester 6\\Kriptografi\\Ranking.ssubgraph",
+    "references": [
+      {
+        "guid": "00000000-0000-0000-0000-0000000000c0",
+        "propertyName": "SubgraphReference_0"
+      }
+    ],
+    "combinedWithNodeLibary": false,
+    "initGraphIdentity": ""
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "e87a47f1-ac3a-15b8-e852-9d32ec100810",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "WhatsApp Image 2026-07-09 at 03.50.31",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\HP\\Downloads\\WhatsApp Image 2026-07-09 at 03.50.31.jpeg",
+    "references": []
+  }
+]

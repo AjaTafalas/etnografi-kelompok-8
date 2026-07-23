@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "b0cc226c-0608-16c3-e0f1-4d7d06e198ea",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "—Pngtree—bird of paradise isolated on_20617001",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\HP\\Downloads\\—Pngtree—bird of paradise isolated on_20617001.png",
+    "references": []
+  }
+]

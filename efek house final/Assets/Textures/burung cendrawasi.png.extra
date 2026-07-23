@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "72d99408-f321-e5e8-e3f0-aeb61892d203",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "burung cendrawasi",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\HP\\Downloads\\burung cendrawasi.png",
+    "references": []
+  }
+]

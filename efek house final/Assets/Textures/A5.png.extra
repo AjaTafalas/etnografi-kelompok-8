@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "78f700a3-886d-2017-f581-48da23af746e",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "A5",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "D:\\Aset Grafika\\A5.png",
+    "references": []
+  }
+]
